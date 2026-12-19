@@ -332,3 +332,22 @@ Local transcription uses [whisper.cpp](https://github.com/ggml-org/whisper.cpp),
 | **Controller** | HTTP endpoint handler |
 | **Persistence** | Database/storage concerns |
 | **Projection** | Optimized read model for specific queries |
+
+
+## Testing
+
+cue has a comprehensive test suite. Here's how to run it:
+
+```bash
+# Unit tests only (fast, ~30s)
+./mvnw test
+
+# Integration tests (requires running DB)
+./mvnw verify -P integration
+
+# Full suite with coverage report
+./mvnw clean verify jacoco:report
+open target/site/jacoco/index.html
+```
+
+Current coverage: **82%** (target: 85%)
