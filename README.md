@@ -351,3 +351,9 @@ open target/site/jacoco/index.html
 ```
 
 Current coverage: **82%** (target: 85%)
+
+
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+Released under MIT.
+If this helps you, drop a ⭐.
